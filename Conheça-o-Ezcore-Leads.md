@@ -1,4 +1,4 @@
-![Ezcore Leads](https://ibb.co/TKZJHZy)
+![Ezcore Leads](https://i.ibb.co/VHdbvd6/Screenshot-1.png)
 
 O **ezcore Leads** é um **CRM** com foco no captação de alunos para faculdades e escolas.
 
